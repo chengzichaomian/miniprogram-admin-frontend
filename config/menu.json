@@ -1,0 +1,45 @@
+[
+  {
+    "name": "overview",
+    "label": "menu.overview",
+    "icon": "House",
+    "permissions": []
+  },
+  {
+    "name": "hostapp",
+    "label": "menu.hostapp",
+    "icon": "Grid",
+    "permissions": ["miniProgramDev", "miniProgramAdmin"]
+  },
+  {
+    "name": "sdk",
+    "label": "menu.sdk",
+    "icon": "Download",
+    "permissions": ["miniProgramDev", "miniProgramAdmin", "superAdmin"]
+  },
+  {
+    "name": "toolbox",
+    "label": "menu.toolbox",
+    "icon": "Tools",
+    "permissions": ["miniProgramDev", "miniProgramAdmin"]
+  },
+  {
+    "name": "admin",
+    "label": "menu.admin",
+    "icon": "Operation",
+    "permissions": ["superAdmin"],
+    "children": [
+      {
+        "name": "approval",
+        "label": "menu.approval",
+        "permissions": ["superAdmin"]
+      },
+      {
+        "name": "approval-record",
+        "label": "menu.approvalRecord",
+        "permissions": ["superAdmin"],
+        "external": "/page/management/approval/record"
+      }
+    ]
+  }
+]

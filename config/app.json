@@ -1,0 +1,11 @@
+{
+  "brand": "Zekun",
+  "product": "Mini Program Admin",
+  "external": {
+    "frame": false,
+    "login": "/user/login.html",
+    "helpDoc": "",
+    "ideDownload": ""
+  },
+  "mock": true
+}

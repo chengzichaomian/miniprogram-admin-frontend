@@ -1,0 +1,30 @@
+[
+  {
+    "id": "android",
+    "name": "Android SDK",
+    "latest": {
+      "versionNum": "Zekun 2.4.0",
+      "updateTime": "2024-11-08",
+      "downloadUrl": "",
+      "updateDetail": {
+        "en_US": "1. Request headers can be injected by the host app. <br/>2. A v2 MiniAppEventHandler interface is provided for customizing event dispatch.",
+        "zh_CN": "1. 支持宿主 App 透传自定义请求头。<br/>2. 新增 MiniAppEventHandler V2 接口，可自定义事件分发。"
+      }
+    },
+    "history": []
+  },
+  {
+    "id": "ios",
+    "name": "iOS SDK",
+    "latest": {
+      "versionNum": "Zekun 2.4.0",
+      "updateTime": "2024-11-08",
+      "downloadUrl": "",
+      "updateDetail": {
+        "en_US": "1. Request headers can be injected by the host app. <br/>2. A v2 MiniAppEventHandler interface is provided for customizing event dispatch.",
+        "zh_CN": "1. 支持宿主 App 透传自定义请求头。<br/>2. 新增 MiniAppEventHandler V2 接口，可自定义事件分发。"
+      }
+    },
+    "history": []
+  }
+]
